@@ -566,7 +566,7 @@ resource "google_dataproc_cluster" "sphs_creation" {
 
 resource "null_resource" "gitclone" {
     provisioner "local-exec" {
-        command = "cd ~ && gsutil cp -r serverless-spark-workshop gs://s8s-code-and-data-bucket-${local.project_nbr}"
+        command = "cd ~ && gcloud storage cp --recursive serverless-spark-workshop gs://s8s-code-and-data-bucket-${local.project_nbr}"
         interpreter = ["bash", "-c"]
     }
     depends_on = [
