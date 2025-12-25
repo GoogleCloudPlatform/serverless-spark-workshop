@@ -19,5 +19,5 @@
 # (User-managed notebook server)
 #........................................................................
 
-gsutil cp gs://USER_ID-s8s_notebook_bucket-PROJECT_NBR/vai-pipelines/*.ipynb /home/jupyter/
+gcloud storage cp gs://USER_ID-s8s_notebook_bucket-PROJECT_NBR/vai-pipelines/*.ipynb /home/jupyter/
 chown jupyter:jupyter /home/jupyter/*
