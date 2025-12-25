@@ -46,7 +46,7 @@ Run the following gcloud command in Cloud Shell to create the bucket to store da
 <hr>
 
 ```
-gsutil mb -p $PROJECT_ID -c STANDARD -l $REGION -b on gs://$BUCKET_CODE
+gcloud storage buckets create gs://$BUCKET_CODE --project=$PROJECT_ID --default-storage-class=STANDARD --location=$REGION --uniform-bucket-level-access
 ```
 
 <br>
