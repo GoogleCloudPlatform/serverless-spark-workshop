@@ -125,7 +125,7 @@ resource "google_storage_bucket" "gcs-bucket" {
   force_destroy = true
   provisioner "local-exec" {
     interpreter = ["/bin/bash" ,"-c"]
-    command = "gsutil cp '${var.src_customer_data}' '${var.dst_customer_data}'/ && gsutil cp '${var.src_service_data}' '${var.dst_service_data}'/ && gsutil cp '${var.src_telecom_data}' '${var.dst_telecom_data}'/"
+    command = "gcloud storage cp '${var.src_customer_data}' '${var.dst_customer_data}'/ && gcloud storage cp '${var.src_service_data}' '${var.dst_service_data}'/ && gcloud storage cp '${var.src_telecom_data}' '${var.dst_telecom_data}'/"
 
 }
 }

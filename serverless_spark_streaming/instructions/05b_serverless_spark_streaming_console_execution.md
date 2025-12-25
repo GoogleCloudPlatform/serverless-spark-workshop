@@ -135,7 +135,7 @@ BUCKET_CODE=                                        #GCP bucket where our code, 
 #### 4.2.2 Command to copy Files.
 
 ```
-gsutil cp gs://$BUCKET_CODE/serverless_spark_streaming/01-datasets/data_files/<<file_name>>  gs://$BUCKET_CODE/serverless_spark_streaming/01-datasets/streaming_data/
+gcloud storage cp gs://$BUCKET_CODE/serverless_spark_streaming/01-datasets/data_files/<<file_name>>  gs://$BUCKET_CODE/serverless_spark_streaming/01-datasets/streaming_data/
 
 ```
 
