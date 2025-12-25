@@ -48,7 +48,7 @@ BUCKET_PHS= #Bucket name for Persistent History Server
 A bucket is created which will be attached to history server for storing of application logs.
 
 ```
-gsutil mb -p $PROJECT_ID -c STANDARD -l $REGION -b on gs://$BUCKET_PHS
+gcloud storage buckets create gs://$BUCKET_PHS --project $PROJECT_ID --default-storage-class STANDARD --location $REGION --uniform-bucket-level-access
 ```
 
 <br>
