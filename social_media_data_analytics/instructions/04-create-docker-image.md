@@ -26,7 +26,7 @@ gcloud auth configure-docker ${REGION}-docker.pkg.dev
 Run the below command in VM.
 
 ```
-gsutil cp \
+gcloud storage cp \
   gs://spark-lib/bigquery/spark-bigquery-with-dependencies_2.12-0.22.2.jar .
 
 ```

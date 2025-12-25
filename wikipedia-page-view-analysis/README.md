@@ -21,7 +21,7 @@ LOCATION=us-central1
 
 A storage bucket is needed, for Serverless Spark. Lets create one-
 ```
-gsutil mb -p $PROJECT_ID -c STANDARD -l $LOCATION -b on $BQ_UI_BUCKET_NM
+gcloud storage buckets create --project $PROJECT_ID --default-storage-class STANDARD --location $LOCATION --uniform-bucket-level-access $BQ_UI_BUCKET_NM
 ```
 
 ## 4. Needed in the UI

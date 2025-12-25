@@ -48,7 +48,7 @@ Run the following gcloud command in Cloud Shell to create the bucket to store da
 <hr>
 
 ```
-gsutil mb -p $PROJECT_ID -c STANDARD -l $REGION -b on gs://$BUCKET_CODE
+gcloud storage buckets create gs://$BUCKET_CODE --project=$PROJECT_ID --default-storage-class=STANDARD --location=$REGION --uniform-bucket-level-access
 ```
 
 <br>
@@ -88,7 +88,7 @@ bq show --connection $PROJECT_ID.$REGION.$CONNECTION_ID
 Grant the necessary permissions to the Service Account:<br>
 
 ```
-gsutil iam ch serviceAccount:<your_service_account_id_here>:objectViewer gs://$BUCKET_CODE
+gcloud storage buckets add-iam-policy-binding gs://$BUCKET_CODE --member=serviceAccount:<your_service_account_id_here> --role=roles/storage.objectViewer
 ```
 
 ## 6. Create a BigLake table:

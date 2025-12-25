@@ -48,7 +48,7 @@ We will use it throughout the lab. <br>
 Run the below command in VM.
 
 ```
-gsutil cp \
+gcloud storage cp \
   gs://spark-lib/bigquery/spark-bigquery-with-dependencies_2.12-0.22.2.jar .
 
 ```
